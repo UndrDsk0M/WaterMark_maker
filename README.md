@@ -18,6 +18,7 @@ and the output will be like :
             "path": f"{resualt_path}.{resualt_format}",     # picture url 
             "the_image": img,
         }
-        
 
+## License
 
+This project is licensed under the [MIT License](LICENSE).
